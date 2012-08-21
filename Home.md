@@ -8,4 +8,4 @@ A good place to start is the introduction which will guide you through making yo
 
 ### Introduction
 
-* [What is FragIt?](What Is FragIt)
+* [What is FragIt?](What-is-fragit)
