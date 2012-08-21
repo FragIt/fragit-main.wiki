@@ -1,3 +1,5 @@
 FragIt is a tool to generate input files for fragment based methods from [any molecule](http://openbabel.org/docs/2.3.0/FileFormats/Overview.html). FragIt was created out of a need to fast and reliably generate input files for fragment based methods because the input files tend to be difficult to manage by hand, especially for large systems such as proteins and polymers.
 
 Currently it supports the [Fragment Molecular Orbital (FMO)](http://en.wikipedia.org/wiki/Fragment_Molecular_Orbital) method which is available in [GAMESS](http://www.msg.ameslab.gov/gamess/). New writers can be added easily to enable your favorite method to take full advantage of FragIt.
+
+Based on the FragIt API, we have also created a [FragIt homepage](http://www.fragit.org/) where you can upload  files you want to fragment.
