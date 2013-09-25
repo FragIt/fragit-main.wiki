@@ -9,4 +9,4 @@ A good place to start is the introduction which will guide you through making yo
 ### Introduction
 
 * [What is FragIt?](wiki/What-is-fragit)
-* [How do I use FragIt?](wiki/how-to-use-fragit)
+* [How do I use FragIt?](wiki/How-do-I-use-FragIt%3F)
