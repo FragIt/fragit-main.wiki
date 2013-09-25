@@ -2,7 +2,7 @@ Once FragIt is installed correctly, you can use it directly from the command lin
 
 `fragit -h`
 
-### Recommended work-flow for FragIt
+### Recommended basic work-flow for FragIt
 Here we will present the preferred work flow when using FragIt. First, we use FragIt to generate a **configuration file** which we will modify to our needs. Simply run
 
 `fragit --make-config=myconfig.ini`
@@ -19,4 +19,4 @@ You can visualize the result by invoking `pymol` from the command line as
 
 `pymol ala_phe_ala.inp.pymol`
 
-you can also run the calculation in GAMESS.
+When you are satisfied with the result, you can run the calculation in GAMESS
