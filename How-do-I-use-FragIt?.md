@@ -25,6 +25,6 @@ If you are satisfied with the result, you can run the calculation in GAMESS
 
 FragIt contains many possibilities to customize the fragmentation procedure. Here are some of the most common options
 
-* [Explicitly define an exact location in a protein to cut](wiki/Howto-explicitly-cut-bonds).
+* [Explicitly define an exact location in a protein to cut](Howto-explicitly-cut-bonds).
 * Specify a broken bond as protected to avoid cutting that bond.
 * Combine several fragments into one.
