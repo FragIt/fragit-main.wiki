@@ -19,4 +19,12 @@ You can visualize the result by invoking `pymol` from the command line as
 
 `pymol ala_phe_ala.inp.pymol`
 
-When you are satisfied with the result, you can run the calculation in GAMESS
+If you are satisfied with the result, you can run the calculation in GAMESS
+
+#### What if I'm not satisfied with the result?
+
+FragIt contains many possibilities to customize the fragmentation procedure. Here are some of the most common options
+
+* Explicitly define an exact location in a protein to cut.
+* Specify a broken bond as protected to avoid cutting that bond.
+* Combine several fragments into one.
