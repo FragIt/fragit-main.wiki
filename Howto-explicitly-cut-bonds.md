@@ -1,4 +1,4 @@
-So you want to manually specify a place to cut in a structure? This is possible from the configuration file, so here we assume that you've read the [basic workflow](wiki/How-do-I-use-FragIt%3F) and have a configuration file.
+So you want to manually specify a place to cut in a structure? This is possible from the configuration file, so here we assume that you've read the [basic workflow](How-do-I-use-FragIt%3F) and have a configuration file.
 
 In the configuration file, there is a section called `explicitfragmentpairs` and a variable called `pairs`. By specifying a *semi-colon* (";") delimited list of pairs (delimited by commas) of atom id's, FragIt will automatically also fragment these points.
 
