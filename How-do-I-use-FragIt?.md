@@ -9,7 +9,7 @@ Here we will present the preferred work flow when using FragIt. First, we use Fr
 
 to generate the file `myconfig.ini` which you can edit in your favourite text editor. It is always nice to be able to visualize the fragmentation to see if anything has gone wrong. To do this, FragIt can automatically generate appropriate pymol scripts for you to use. Change the `writepymol` setting in the `[output]` section of the `myconfig.ini` file to `True`.
 
-Next, get up your favorite *protonated* PDB file (or use the [following example file](https://gist.github.com/cstein/6699200#file-ala_phe_ala-pdb) called `ala_phe_ala.pdb`) to fragment it using FragIt to create an input file (.inp) for the Fragment Molecular Orbital (FMO) method and a `.pymol` file that we can visualize. Here shown for the example file `ala_phe_ala.pdb` that is provided.
+Next, get your favorite *protonated* PDB file (or use the [following example file](https://gist.github.com/cstein/6699200#file-ala_phe_ala-pdb) called `ala_phe_ala.pdb`) to fragment it using FragIt to create an input file (.inp) for the Fragment Molecular Orbital (FMO) method and a `.pymol` file that we can visualize. Here shown for the example file `ala_phe_ala.pdb` that is provided.
 
 `fragit --use-config=myconfig.ini ala_phe_ala.pdb`
 
