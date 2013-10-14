@@ -1,7 +1,7 @@
 If you want to create your own patterns for fragmentation and use those custom patterns instead you should read along for an example or two.
 
 ### Protein Backbone
-Initially, FragIt was made for the FMO method in GAMESS. Here, it is customary to cut next to peptide bonds because it behaves *like* a conjugated bond. It is also not recommended when using the FMO method to cut the [disulfide bond](Howto-define-custom-patterns) in a protein. Thus, the default [SMARTS](http://www.daylight.com/dayhtml/doc/theory/theory.smarts.html) fragmentation pattern for a peptide polymer is
+Initially, FragIt was made for the FMO method in GAMESS. Here, it is customary to cut next to peptide bonds because it behaves *like* a conjugated bond. It is also not recommended when using the FMO method to cut the [disulfide bond](Howto-define-custom-patterns#disulfide-bonds) in a protein. Thus, the default [SMARTS](http://www.daylight.com/dayhtml/doc/theory/theory.smarts.html) fragmentation pattern for a peptide polymer is
 
     [$(CN)][$(C(=O)NCC(=O))]
 
