@@ -7,8 +7,52 @@ In a terminal type
 
 The default configuration file typically looks like this:
 ```ini
-[a]
-b = 0.0
+[mergepatterns]
+glycine =
+
+[fragmentation]
+chargemodel = MMFF94
+combinefragments =
+writer = GAMESS-FMO
+groupcount = 1
+maxfragsize = 50
+
+[explicitfragmentpairs]
+pairs =
+
+[mfcc]
+order = 0
+
+[fragmentpatterns]
+a-d-pyranose = [$(C1C(CO)OC(O)C(O)C1(O))][$(OC1C(O)C(O)CC(CO)O1)]
+peptide = [$(CN)][$(C(=O)NCC(=O))]
+dnabackbone = [$(CCOP)][$(CC1OCCC1)]
+
+[qmmm]
+includecovalent = False
+includeallwithin = 0.0
+hbonddistancemin = 2.5
+hbondangle = 110.0
+hbonddistancemax = 3.9
+includehbondacceptors = False
+includehbonddonors = False
+
+[protectpatterns]
+nterminal = [$([NH2]),$([NH3])]CC(=O)[$(NCC=O)]
+
+[explicitprotectatoms]
+atomids =
+
+[output]
+freezebackbone = False
+verbose = True
+useatomnames = True
+buffer = 0.0
+writejmol = False
+boundaries =
+writepymol = False
+centralfragment = 0
+active = 0.0
 ```
 We see different configuration groups such as `[fragmentation]` or `[output]`.
 Each group in the configuration file pertains to a different part of FragIt.
