@@ -3,7 +3,7 @@ FragIt can be used through the command line but it is often more useful to have 
 We start out by creating a configuration file which we will call `config.ini`.
 In a terminal type
 
-    fragit --make-config=config.ini
+    fragit-conf -o config.ini
 
 The default configuration file typically looks like this:
 ```ini
@@ -70,3 +70,14 @@ To see the generated fragmentation you can launch PyMol with the newly generated
     pymol structure.inp.pymol
 
 Do note that the PyMol script always has the file ending `.pymol` and it starts with the base name of your input file.
+
+## Other default options?
+The `fragit-conf` tool provides additional configuration options by default which are optimized for different programs / interfaces.
+The default is `FMO` for use in the Fragment Molecular Orbital method.
+To use a specific format you can use the `-f` option followed by a format code.
+Currently only `BARE`, `FMO` and `PE` are supported.
+They are
+
+  * `BARE`: clean sheet configuration file. Will only solute solvent systems.
+  * `FMO`: patterns optimized for use in FMO.
+  * `PE`: patterns optimized to be used in polarizable embedding potential calculations.
