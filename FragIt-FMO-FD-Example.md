@@ -2,7 +2,7 @@ This example will help you setup an FMO frozen domain (FD) calculation using Fra
 
 We start out by creating a configuration file
 
-    fragit --make-config=fmofd.ini
+    fragit-conf -o fmofd.ini
 
 In FMO/FD, one has an active region *A* which is to be geometry optimized.
 Surrounding *A* is a buffer region *b* which has its electronic structure optimized using the same level of theory as *A*.
