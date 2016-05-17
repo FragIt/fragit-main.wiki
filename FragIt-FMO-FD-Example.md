@@ -1,5 +1,3 @@
-# FragIt FMO/FD Example
-
 This example will help you setup an FMO frozen domain (FD) calculation using FragIt.
 
 We start out by creating a configuration file
