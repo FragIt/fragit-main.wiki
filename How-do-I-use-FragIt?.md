@@ -33,7 +33,7 @@ If you are satisfied with the result, you can run the calculation in GAMESS.
 
 FragIt contains many possibilities to customize the fragmentation procedure. Here are some of the most common options
 
-* [Specify new patterns of fragmentation](Howto-define-custom-patterns).
+* [Specify new patterns of fragmentation](Define-custom-patterns).
 * [Explicitly define an exact location in a protein to cut](Explicitly-cut-bonds).
 * Specify a broken bond as protected to avoid cutting that bond.
 * Combine several fragments into one.
