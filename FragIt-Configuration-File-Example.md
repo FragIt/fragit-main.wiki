@@ -78,6 +78,6 @@ To use a specific format you can use the `-f` option followed by a format code.
 Currently only `BARE`, `FMO` and `PE` are supported.
 They are
 
-  * `BARE`: clean sheet configuration file. Will only solute solvent systems.
+  * `BARE`: clean sheet configuration file. Will only fragment solute solvent systems.
   * `FMO`: patterns optimized for use in FMO.
   * `PE`: patterns optimized to be used in polarizable embedding potential calculations.
