@@ -6,7 +6,8 @@ Once FragIt is installed correctly, you can use it directly from the command lin
 Here we will present the preferred workflow when using FragIt.
 First, we use FragIt to generate a **configuration file** which we will modify to our needs.
 The default way to do this changed in [version 1.6.0](https://github.com/FragIt/fragit-main/releases/tag/release-1.6.0).
-Simply run
+
+In version 1.6 and later you simply run
 
     fragit-conf -o myconfig.ini
 
